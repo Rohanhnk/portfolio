@@ -1,32 +1,81 @@
 @import "tailwindcss";
 
+/* Clean minimal color scheme */
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #111827;
+  --secondary: #f9fafb;
+  --muted: #6b7280;
 }
 
-.dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+html.dark {
+  --background: #111827;
+  --foreground: #f9fafb;
+  --secondary: #1f2937;
+  --muted: #9ca3af;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Base styles */
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    sans-serif;
   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Clean overrides for light mode */
+html.light body {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+}
+
+html.light .bg-white {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-gray-50 {
+  background-color: #f9fafb !important;
+}
+
+html.light .text-gray-900 {
+  color: #111827 !important;
+}
+
+html.light .text-gray-600 {
+  color: #4b5563 !important;
+}
+
+html.light .text-gray-700 {
+  color: #374151 !important;
+}
+
+/* Dark mode overrides */
+html.dark body {
+  background-color: #111827 !important;
+  color: #f9fafb !important;
+}
+
+html.dark .bg-white {
+  background-color: #1f2937 !important;
+}
+
+html.dark .bg-gray-50 {
+  background-color: #374151 !important;
+}
+
+html.dark .text-gray-900 {
+  color: #f9fafb !important;
+}
+
+html.dark .text-gray-600 {
+  color: #d1d5db !important;
+}
+
+html.dark .text-gray-700 {
+  color: #e5e7eb !important;
+}
+
+html.dark .border-gray-200 {
+  border-color: #374151 !important;
 }

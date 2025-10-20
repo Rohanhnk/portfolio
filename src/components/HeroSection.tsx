@@ -3,7 +3,7 @@ import SocialLinks from "./SocialLinks";
 
 export default function HeroSection() {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 to-white dark:from-gray-900 dark:to-gray-800 transition-colors duration-500">
+    <section className="min-h-screen flex items-center justify-center bg-white dark:bg-gray-900 transition-colors duration-500">
       <div className="max-w-4xl mx-auto px-6 py-20">
         <div className="flex flex-col items-center text-center -mt-8">
           {/* Profile Image */}
@@ -13,7 +13,7 @@ export default function HeroSection() {
                 src="/Rohan1.jpg"
                 alt="Rohan's Profile"
                 fill
-                className="rounded-full object-cover object-center shadow-lg border-4 border-white dark:border-gray-600"
+                className="rounded-full object-cover object-center shadow-lg border-2 border-gray-200 dark:border-gray-700"
                 priority
               />
             </div>
@@ -46,7 +46,7 @@ export default function HeroSection() {
           <div className="flex justify-center space-x-4">
             <a
               href="#projects"
-              className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 px-8 py-3 rounded-lg font-medium hover:bg-gray-800 dark:hover:bg-gray-100 transition-colors duration-200 shadow-lg"
+              className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 px-8 py-3 rounded-lg font-medium hover:bg-gray-800 dark:hover:bg-gray-100 transition-colors duration-200 shadow-md hover:shadow-lg"
             >
               View My Work
             </a>

@@ -3,7 +3,7 @@ import { getAllBlogPosts } from "@/lib/blogs";
 export default function BlogList() {
   const posts = getAllBlogPosts();
   return (
-    <section className="py-20 bg-gray-50 dark:bg-gray-800 transition-colors duration-500">
+    <section className="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
@@ -25,7 +25,7 @@ export default function BlogList() {
                   {post.date}
                 </time>
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3 group-hover:text-gray-700 dark:group-hover:text-gray-200 transition-colors">
                 <a href={`/blog/${post.slug}`} className="hover:underline">
                   {post.title}
                 </a>

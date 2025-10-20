@@ -25,6 +25,13 @@ const projects: Project[] = [
     github: "https://github.com/Rohanhnk/quizapp",
     demo: "https://knowledgexp.netlify.app",
   },
+  {
+    title: "AI Agent",
+    description:
+      "AI Agent is a terminal-style TypeScript/Node app that returns dad jokes with matching images. Interact via `npm start <prompt>` (e.g. `npm start tell me a dad joke`).",
+    github: "https://github.com/Rohanhnk/AI-agent",
+    demo: "CLI: npm start <prompt>",
+  },
 ];
 
 export default function Home() {

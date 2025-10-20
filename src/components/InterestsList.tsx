@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function InterestsList() {
   const interests = getAllInterests();
   return (
-    <section className="py-20 bg-white dark:bg-gray-900 transition-colors duration-500">
+    <section className="py-20 bg-gray-50 dark:bg-gray-800 transition-colors duration-500">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
@@ -19,9 +19,9 @@ export default function InterestsList() {
           {interests.map((interest) => (
             <div
               key={interest.slug}
-              className="group bg-gradient-to-br from-gray-50 to-white dark:from-gray-800 dark:to-gray-700 rounded-xl p-6 border border-gray-200 dark:border-gray-700 hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+              className="group bg-white dark:bg-gray-700 rounded-lg p-6 border border-gray-200 dark:border-gray-600 hover:shadow-lg transition-all duration-300"
             >
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3 group-hover:text-gray-700 dark:group-hover:text-gray-200 transition-colors">
                 <Link
                   href={`/interests/${interest.slug}`}
                   className="hover:underline"

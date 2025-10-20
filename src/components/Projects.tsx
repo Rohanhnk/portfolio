@@ -15,7 +15,7 @@ export default function Projects({ projects }: ProjectsProps) {
   return (
     <section
       id="projects"
-      className="py-20 bg-white dark:bg-gray-900 transition-colors duration-500"
+      className="py-20 bg-gray-50 dark:bg-gray-800 transition-colors duration-500"
     >
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
@@ -31,9 +31,9 @@ export default function Projects({ projects }: ProjectsProps) {
           {projects.map((project) => (
             <div
               key={project.title}
-              className="group bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-6 hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+              className="group bg-white dark:bg-gray-700 rounded-lg border border-gray-200 dark:border-gray-600 p-6 hover:shadow-lg transition-all duration-300"
             >
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3 group-hover:text-gray-700 dark:group-hover:text-gray-200 transition-colors">
                 {project.title}
               </h3>
               <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
