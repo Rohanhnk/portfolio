@@ -183,6 +183,32 @@
 .interest-list details:last-child { border-bottom: 1px solid var(--line); }
 .interest-list summary { cursor: pointer; font-size: 1.15rem; font-weight: 600; }
 .interest-list details p { margin-top: .75rem; }
+.skills-panel {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--line);
+  padding-top: clamp(1.5rem, 3vw, 2.25rem);
+}
+.skills-panel h3 {
+  margin-bottom: 1.35rem;
+  font-size: clamp(1.65rem, 3.2vw, 2.65rem);
+  font-weight: 620;
+  line-height: 1.1;
+  letter-spacing: -.045em;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .8rem;
+}
+.skills-group {
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  background: color-mix(in srgb, var(--paper) 53%, transparent);
+  padding: 1rem;
+}
+.skills-group h4 { margin-bottom: .75rem; font-weight: 650; }
+.skills-group ul { display: flex; flex-wrap: wrap; gap: .4rem; }
+.skills-group li { border: 1px solid var(--line); border-radius: .2rem; padding: .25rem .5rem; color: var(--quiet); font-size: .875rem; }
 .journal-list article { display: grid; grid-template-columns: minmax(7.5rem, .22fr) 1fr; gap: .8rem; border-top: 1px solid var(--line); padding-block: 1.35rem; }
 .journal-list article:last-child { border-bottom: 1px solid var(--line); }
 .journal-list time { padding-top: .55rem; }

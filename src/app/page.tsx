@@ -8,6 +8,13 @@ import "./portfolio.css";
 
 const githubProfile = "https://github.com/Rohanhnk";
 
+const technicalSkills = [
+  { category: "Languages", items: ["TypeScript", "JavaScript", "Python", "HTML", "CSS"] },
+  { category: "Frameworks and Libraries", items: ["React", "Next.js", "FastAPI", "Tailwind CSS"] },
+  { category: "Data and Platforms", items: ["SQLite", "Clerk", "GitHub API", "OpenAI API", "REST APIs"] },
+  { category: "Developer Tools", items: ["Git", "GitHub Actions", "Vitest", "pytest", "Jupyter", "Vercel"] },
+];
+
 type Project = {
   title: string;
   description: string;
@@ -190,6 +197,19 @@ export default function Home() {
                 </details>
               ))}
             </div>
+            <section className="skills-panel" id="skills" aria-labelledby="skills-title">
+              <h3 id="skills-title">Technical Skills</h3>
+              <div className="skills-grid">
+                {technicalSkills.map(({ category, items }) => (
+                  <div className="skills-group" key={category}>
+                    <h4>{category}</h4>
+                    <ul role="list">
+                      {items.map((skill) => <li key={skill}>{skill}</li>)}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </section>
           </div>
         </section>
         <section className="ink-section ink-section--journal" id="journal" aria-labelledby="journal-title">
