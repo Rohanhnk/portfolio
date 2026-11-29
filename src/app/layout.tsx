@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/WorkingThemeProvider";
-import WorkingThemeToggle from "@/components/WorkingThemeToggle";
+import ArrowheadEffects from "@/components/ArrowheadEffects";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,8 +35,8 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <ThemeProvider>
-          <WorkingThemeToggle />
           {children}
+          <ArrowheadEffects />
         </ThemeProvider>
       </body>
     </html>
