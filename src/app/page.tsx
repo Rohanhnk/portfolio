@@ -11,7 +11,7 @@ const githubProfile = "https://github.com/Rohanhnk";
 const technicalSkills = [
   { category: "Languages", items: ["TypeScript", "JavaScript", "Python", "C", "C++", "HTML", "CSS"] },
   { category: "Frameworks and Libraries", items: ["React", "Next.js", "FastAPI", "Tailwind CSS"] },
-  { category: "Data and Platforms", items: ["SQLite", "Clerk", "GitHub API", "OpenAI API", "REST APIs"] },
+  { category: "Data and Platforms", items: ["SQLite", "MySQL", "Clerk", "GitHub API", "OpenAI API", "REST APIs"] },
   { category: "Developer Tools", items: ["Git", "GitHub Actions", "Vitest", "pytest", "Jupyter", "Vercel"] },
 ];
 
